@@ -623,19 +623,60 @@ const SLIDES = [
   },
 
   // 2 — TIME
+
+
+    // 2 — TIMINGS
   {
     dur: 9000,
     build(el) {
       el.innerHTML = `
-        <p class="t-label ceremony-begins reveal" style="--dl:.1s">The ceremony begins</p>
-        <div class="t-display wedding-name reveal" style="--dl:.4s;font-size:clamp(3rem,11vw,7.5rem); margin-top:5vh; margin-bottom:2vh;color:var(--ivory)">Noon</div>
-        <p class="t-body fade" style="--dl:.9s;margin-top:16px;max-width:400px">
-          Arrive with joy.<br>Remember the couple in your prayers.
+        <p class="t-label reveal" style="--dl:.1s">The ceremony begins</p>
+
+        <div class="timeline">
+          <div class="tl-row reveal" style="--dl:.4s">
+            <span class="tl-time">1:00 PM</span>
+            <span class="tl-dot"></span>
+            <span class="tl-event">Arrival of guests</span>
+          </div>
+          <div class="tl-row reveal" style="--dl:.7s">
+            <span class="tl-time">1:30 PM</span>
+            <span class="tl-dot"></span>
+            <span class="tl-event">Barat reception</span>
+          </div>
+          <div class="tl-row reveal" style="--dl:1s">
+            <span class="tl-time">1:40 PM</span>
+            <span class="tl-dot"></span>
+            <span class="tl-event">Lunch</span>
+          </div>
+          <div class="tl-row reveal" style="--dl:1.3s">
+            <span class="tl-time">3:30 PM</span>
+            <span class="tl-dot"></span>
+            <span class="tl-event">Rukhsati</span>
+          </div>
+        </div>
+
+        <p class="t-body fade" style="--dl:1.9s;margin-top:26px">
+          Arrive with joy. Bring your blessings.
         </p>
       `;
       run(el);
     }
   },
+  
+  
+  // {
+  //   dur: 9000,
+  //   build(el) {
+  //     el.innerHTML = `
+  //       <p class="t-label ceremony-begins reveal" style="--dl:.1s">The ceremony begins</p>
+  //       <div class="t-display wedding-name reveal" style="--dl:.4s;font-size:clamp(3rem,11vw,7.5rem); margin-top:5vh; margin-bottom:2vh;color:var(--ivory)">Noon</div>
+  //       <p class="t-body fade" style="--dl:.9s;margin-top:16px;max-width:400px">
+  //         Arrive with joy.<br>Remember the couple in your prayers.
+  //       </p>
+  //     `;
+  //     run(el);
+  //   }
+  // },
 
   // 3 — VENUE
   {
